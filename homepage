@@ -1,0 +1,8 @@
+<html>
+<head> 
+    <title>StreamerCon</title>
+    <ul style="display: flex; flex-direction:row;justify-content:space-between;"></ul>
+</head>
+<main>
+    <h1> Home Page </h1>
+</main>
