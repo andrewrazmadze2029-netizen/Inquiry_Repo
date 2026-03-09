@@ -3,6 +3,24 @@
     <title>StreamerCon</title>
     <ul style="display: flex; flex-direction:row;justify-content:space-between;"></ul>
 </head>
-<main>
-    <h1> Home Page </h1>
+<body>
+
+    <main>
+        <h1> Home Page </h1>
+    </main>
+    <img src = "/photos-Mia/peoplecrossing.jpg" alt="People crossing by Ryoji Iwata"/>
+    <button> cta </button>
+    <img src = "/photos-Mia/streamergirl.jpg" alt="Streamer girl by Daniel Lincoln"/>
+    <button> cta </button>
+    <img src = "/photos-Mia/Stremer.jpg" alt="streamers by Kadyn Pierce"/>
+    <button>cta</button>\
+    <img src ="/photos-Mia/diego-ph-lightbulb.jpg" alt="light bulb by Diego PH"/>
+    <button>cta</button>
 </main>
+<footer>
+    <p> light bulb by diego ph via unsplash</p>
+    <p> People crossing by Ryoji Iwata via unsplashed</p>
+    <p>Streamer girl by Daniel Lincoln via unsplashed</p>
+</footer>
+</body>
+</html>
